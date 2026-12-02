@@ -727,9 +727,7 @@ def plano_08(t):
     particulas(m, t, "viento", 90)
     if t > 0.6:
         texto(m, "NORBU", 40, 56, "#E8D27A", 3, centro=False)
-    texto(m, maquina("«Soltar no es perder,\nes liberar.»", t, 0.9, 22), 40, 120, "#F4F1E8", 2, centro=False, interlineado=26)
-    if t > 3.0:
-        texto(m, maquina("Te espero en las alturas, Avatar.", t, 3.0, 26), 40, 214, "#9AA3A8", 1, centro=False)
+    texto(m, maquina("Te espero\nen las alturas,\nAvatar.", t, 1.0, 20), 40, 120, "#F4F1E8", 2, centro=False, interlineado=26)
     return m
 
 
@@ -879,9 +877,7 @@ def plano_10(t):
         texto(m, maquina("AVENTURA COOPERATIVA PARA 3 JUGADORES", t, 2.8, 36), 320, 160, "#E8D27A", 1)
         texto(m, maquina("TECLADO Y MANDO", t, 3.8, 30), 320, 174, "#C8C8C0", 1)
     if t > 5.2:
-        texto(m, "Un juego de Ángelo y Nicoll", 320, 193, "#F4F1E8", 1)
-    if t > 6.0:
-        texto(m, "Proyecto académico inspirado en Avatar", 320, 207, "#9AA3A8", 1)
+        texto(m, "Proyecto académico inspirado en Avatar", 320, 196, "#9AA3A8", 1)
     m = destello(m, "#F4F1E8", max(0, 1 - t / 0.45))
     return m
 
